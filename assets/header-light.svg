@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="280" viewBox="0 0 1200 280" role="img" aria-labelledby="title desc">
+  <title id="title">poponyas — Go backend</title>
+  <desc id="desc">Rodion Sharahov's profile. Go backend development, APIs and gRPC.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#f6f8fa"/>
+      <stop offset="1" stop-color="#e3efed"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="280" rx="12" fill="url(#bg)"/>
+  <rect x="48" y="58" width="4" height="165" rx="2" fill="#377e78"/>
+  <g font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace">
+    <text x="80" y="88" font-size="22" letter-spacing="3" fill="#59636e">RODION SHARAHOV</text>
+    <text x="75" y="178" font-size="92" font-weight="600" letter-spacing="-5" fill="#1f2328">poponyas</text>
+    <text x="80" y="220" font-size="25" fill="#59636e">Go / Backend / APIs</text>
+    <text x="955" y="179" font-size="76" fill="#377e78" opacity=".55">{ }</text>
+  </g>
+</svg>
