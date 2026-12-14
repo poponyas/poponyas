@@ -12,7 +12,7 @@ I also contribute to the Go backend of **[Tonight](https://github.com/poponyas/T
 
 ### Tech stack
 
-**Backend:** Go · HTTP / REST · gRPC · Protocol Buffers · Lua 
+**Backend:** Go · HTTP / REST· Lua · gRPC · Protocol Buffers 
 **Data & storage:** PostgreSQL · Redis · Elasticsearch · Kafka · ClickHouse · S3  
 **Infrastructure:** Docker Compose · Kubernetes · Git  
 **Observability:** Prometheus · Grafana · OpenTelemetry
